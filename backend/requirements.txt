@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-multipart
+pandas
+openpyxl
+python-docx
+python-pptx
+pypdf
+pillow
+pytesseract
+pymongo
+python-dotenv
+openai
+google-genai
